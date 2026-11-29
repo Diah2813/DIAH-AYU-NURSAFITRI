@@ -1,0 +1,6 @@
+{
+  "name": "Green Innovation: Teknologi Penjernih Air",
+  "description": "Multimedia Pembelajaran Interaktif (MPI) berbasis Game dan STEAM untuk pembelajaran Teks Prosedur Bahasa Indonesia Kelas IX SMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
